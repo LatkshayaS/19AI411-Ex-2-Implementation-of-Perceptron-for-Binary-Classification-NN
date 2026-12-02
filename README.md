@@ -4,7 +4,7 @@
 <H3>DATE : </H3>
 <H1 ALIGN =CENTER> Implementation of Perceptron for Binary Classification</H1>
 
-AIM:<br><br>
+# AIM:<br><br>
 To implement a perceptron for classification using Python<BR></H3> 
 
 # EQUIPMENTS REQUIRED:
