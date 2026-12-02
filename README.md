@@ -1,6 +1,6 @@
 <H3>ENTER YOUR NAME : Latkshaya S</H3>
 <H3>ENTER YOUR REGISTER NO : 212225240078</H3>
-<H3>EX. NO.1</H3>
+<H3>EX. NO.2</H3>
 <H3>DATE : </H3>
 <H1 ALIGN =CENTER> Implementation of Perceptron for Binary Classification</H1>
 
